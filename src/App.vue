@@ -1,0 +1,1 @@
+<template><ProductsPage/></template><script setup>import ProductsPage from './modules/products/pages/ProductsPage.vue'</script>

@@ -1,0 +1,1 @@
+<template><Table><tr><th>Ad</th><th>Fiyat</th></tr><tr v-for='p in products'><td>{{p.name}}</td><td>{{p.price}}</td></tr></Table></template><script setup>import Table from '../../../shared/components/Table/Table.vue';defineProps(['products'])</script>

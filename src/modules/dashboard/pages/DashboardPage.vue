@@ -1,0 +1,1 @@
+<template><button @click='load'>Yükle</button><StatCard title='Satış' :value='stats.sales'/><StatCard title='Müşteri' :value='stats.customers'/></template><script setup lang='ts'>import {useDashboard} from '../composables/useDashboard';import StatCard from '../components/StatCard.vue';const {stats,load}=useDashboard()</script>

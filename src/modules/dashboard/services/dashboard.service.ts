@@ -1,0 +1,1 @@
+import type {DashboardStats} from '../types/dashboard';export async function fetchDashboard():Promise<DashboardStats>{return {sales:125000,customers:42}}

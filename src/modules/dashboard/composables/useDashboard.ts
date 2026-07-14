@@ -1,0 +1,1 @@
+import {ref} from 'vue';import {fetchDashboard} from '../services/dashboard.service';export function useDashboard(){const stats=ref({sales:0,customers:0});async function load(){stats.value=await fetchDashboard()}return{stats,load}}

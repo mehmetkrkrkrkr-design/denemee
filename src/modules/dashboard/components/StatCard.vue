@@ -1,0 +1,1 @@
+<template><Card><h3>{{title}}</h3><strong>{{value}}</strong></Card></template><script setup lang='ts'>import Card from '../../../shared/components/Card/Card.vue';defineProps<{title:string,value:number}>()</script>

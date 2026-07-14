@@ -1,0 +1,1 @@
+import {ref} from 'vue';export const dark=ref(true);export const toggle=()=>dark.value=!dark.value;

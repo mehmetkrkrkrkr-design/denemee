@@ -1,0 +1,1 @@
+import {reactive} from 'vue';export const toast=reactive({message:'',show:false,open(m){this.message=m;this.show=true}})

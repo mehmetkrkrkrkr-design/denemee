@@ -1,0 +1,1 @@
+export interface DashboardStats{sales:number;customers:number}

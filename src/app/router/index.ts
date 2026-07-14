@@ -1,0 +1,1 @@
+export const routes=[{path:'/',component:'Dashboard'},{path:'/products',component:'Products'},{path:'/quick-sale',component:'QuickSale'}]

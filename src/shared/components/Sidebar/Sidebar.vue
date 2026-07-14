@@ -1,0 +1,1 @@
+<template><aside><ul><li>Dashboard</li><li>Products</li><li>Quick Sale</li></ul></aside></template>

@@ -1,0 +1,1 @@
+<template><div v-if='toast.show'>{{toast.message}}</div></template><script setup>import {toast} from '../../../stores/toast.store'</script>

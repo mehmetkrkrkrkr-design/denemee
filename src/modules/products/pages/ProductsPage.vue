@@ -1,0 +1,1 @@
+<template><Button @click='load'>Yükle</Button><ProductTable :products='products'/></template><script setup>import Button from '../../../shared/components/Button/Button.vue';import ProductTable from '../components/ProductTable.vue';import {useProducts} from '../composables/useProducts';const {products,load}=useProducts()</script>

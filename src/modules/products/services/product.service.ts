@@ -1,0 +1,1 @@
+import type {Product} from '../types/product';export async function getProducts():Promise<Product[]>{return [{id:1,name:'Bilezik',price:12000},{id:2,name:'Yüzük',price:8000}]}
